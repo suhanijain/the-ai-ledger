@@ -1,0 +1,24 @@
+# Render Blueprint with persistent disk for DuckDB (single instance)
+services:
+  - type: web
+    name: the-agentic-ledger
+    runtime: docker
+    plan: starter
+    region: oregon
+    autoDeploy: true
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: "3000"
+      - key: DATA_DIR
+        value: /data
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: ADMIN_TOKEN
+        generateValue: true
+    disk:
+      name: duckdb-data
+      mountPath: /data
+      sizeGB: 5

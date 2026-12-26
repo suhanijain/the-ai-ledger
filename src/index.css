@@ -1,0 +1,115 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-sans: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-paper: #FAF9F6;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #F2EFE9;
+  --color-ink: #141413;
+  --color-ink-secondary: #4A4945;
+  --color-ink-muted: #6E6C66;
+  --color-hairline: #DEDAD0;
+  --color-press: #B91C1C;
+  --color-press-hover: #991B1B;
+  --color-lapis: #B91C1C;
+  --color-lapis-hover: #991B1B;
+  --color-lapis-tint: #FEF2F2;
+  --color-forest: #15803D;
+}
+
+:root {
+  color-scheme: light;
+  font-size: 16px;
+}
+
+html[data-reading-scale="compact"] {
+  font-size: 15px;
+}
+
+html[data-reading-scale="standard"] {
+  font-size: 16px;
+}
+
+html[data-reading-scale="comfortable"] {
+  font-size: 17.5px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+html.dark body {
+  background-color: #121211;
+  color: #F0EEE9;
+}
+
+:where(a, button, input, textarea, select, [tabindex]):focus-visible {
+  outline: 2px solid #B91C1C;
+  outline-offset: 2px;
+}
+
+html.dark :where(a, button, input, textarea, select, [tabindex]):focus-visible {
+  outline-color: #F87171;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-editorial {
+  font-family: var(--font-sans);
+}
+
+.editorial-balance {
+  text-wrap: balance;
+}
+
+.drop-cap::first-letter {
+  font-family: var(--font-display);
+  font-weight: 700;
+  float: left;
+  font-size: 3.35rem;
+  line-height: 0.82;
+  padding-right: 0.45rem;
+  padding-top: 0.22rem;
+  color: #B91C1C;
+}
+
+html.dark .drop-cap::first-letter {
+  color: #F87171;
+}
+
+.broadsheet-double-rule {
+  border-top: 2px solid #141413;
+  border-bottom: 1px solid #141413;
+  height: 5px;
+}
+
+html.dark .broadsheet-double-rule {
+  border-top-color: #E7E4DC;
+  border-bottom-color: #E7E4DC;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
