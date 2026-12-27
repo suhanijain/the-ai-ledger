@@ -1,10 +1,7 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+<img width="252" height="55" alt="image" src="https://github.com/user-attachments/assets/6d3fe30b-198b-462d-9a28-5ff3d29b458c" />
 
-The AI Ledger 
 
-Objective was to have a newsletter customized on Latest in Agentic AI. The newsletter tracks news/ published papers since 2022 and tracks advances on quarterly/ yearly and weekly basis. It is aided with a dedicated code bench. AI Studio by Google was used to build it at speed.
+When creating The Agentic Ledger - Objective was to have a newsletter customized on Latest in Agentic AI. The newsletter tracks news/ published papers since 2022 and tracks advances on quarterly/ yearly and weekly basis. It is aided with a dedicated code bench. AI Studio by Google was used to build it at speed.
 
 Here's the link to access it: https://the-ai-ledger.onrender.com/
 
